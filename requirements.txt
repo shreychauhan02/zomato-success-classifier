@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+google-generativeai
+streamlit
+matplotlib
+seaborn
+joblib
+python-dotenv
+ipykernel
+notebook
